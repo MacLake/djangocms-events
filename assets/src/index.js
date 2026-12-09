@@ -6,7 +6,7 @@ window.jQuery = $;
 window.$ = $;
 window.htmx = require('htmx.org');
 
-$(".djangocms-event-modal-trigger").click(function () {
+$(".djangocms-event-modal-trigger").on("click", function () {
     $("#djangocms-event-detail").modal({
         onHidden: $("#djangocms-event-detail").html('')
     }).modal("show")
