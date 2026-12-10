@@ -88,22 +88,22 @@ or plug-in) indicate the corresponding calendar by its colour.
 The frontend uses the framework Fomantic UI in general and especially for modal overlays and
 optionally an accordion. In its current version it needs jQuery which is also used for event
 handling. Ajax requests for getting the content of event details are done with htmx. These libraries
-are included in the webpack bundle
-`djangocms_events/static/djangocms_events/webpack/index.bundle.js`. In case you already have one or
+are included in the vite bundle
+`djangocms_events/static/djangocms_events/vite/index.bundle.js`. In case you already have one or
 more of these libraries in your CMS base template, so that you don’t need this bundle, or you want
 to adopt the templates to integrate it into your website, you can override the templates by copying
-them to your project and modify them. You might want to build your own webpack bundle based
-on `assets/src/index.js`. If you do, you should rename index in `entry` in `webpack.config.js` in
+them to your project and modify them. You might want to build your own vite bundle based
+on `assets/src/index.js`. If you do, you should rename index in `entry` in `frontend/build.mjs` in
 order to avoid a name conflict with the shipped bundle and link your own bundle.
 
-Short instruction for building the webpack bundles: Clone this repo and enter it in a shell.
+Short instruction for building the vite bundles: Clone this repo and enter it in a shell.
 
 ```shell
 npm install
-npx webpack
+npx vite
 ```
 
-The second bundle `djangocms_events/static/djangocms_events/webpack/calendar.bundle.js` is used for
+The second bundle `djangocms_events/static/djangocms_events/vite/calendar.bundle.js` is used for
 the calendar view in the apphook page and the calendar plug-in.
 
 ## Usage
